@@ -1,0 +1,8 @@
+PASS
+date: 2026-12-07T16:22:15-03:00
+backend tests: ℹ tests 23 ℹ pass 23 ℹ fail 0 
+backend lint: ok
+frontend lint: ok
+frontend build: ✓ built in 165ms
+api flow (vite proxy -> api -> postgres): api-flow.txt
+ui login + 13 screens, dev and production build, 0 console errors: shots-final/, shots-prod/

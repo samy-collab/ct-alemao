@@ -1,0 +1,20 @@
+== cadastro (senhas diferentes)
+{"error":"As senhas não coincidem.","details":[{"field":"confirmPassword","message":"As senhas não coincidem."}]}
+== cadastro ok
+201
+== perfil
+{"user":{"id":"da1e7f05-d5d4-4dcd-8593-ada9e5708315","name":"Lucas Alemão","email":"e2e_1796671111@exemplo.com","birthDate":"1996-03-15","age":30,"sex":"M","weightKg":82,"heightCm":181,"activityLevel":"intenso","goal":"perder","createdAt":"2026-12-07T19:18:31.457Z","energy":{"bmr":1806,"tdee":3115,
+== cronograma
+201
+201
+== treinos
+{"id":"6e6c0fa4-5297-4300-a761-fde155069536","activity":"musculacao","activityLabel":"Musculação","title":"Treino A - Peito e tríceps","date":"2026-12-07","startTime":"07:10","durationMin":70,"inte
+{"id":"4a1f089e-0bbf-4e1c-a3d5-78e4ae543ebd","activity":"corrida","activityLabel":"Corrida","title":"Corrida no parque",
+== refeições
+201
+201
+{"date":"2026-12-07","ml":1500}
+== dia do lixo
+{"date":"2026-12-07","kind":"lixo","note":"Rodízio de pizza"}
+== dashboard
+{'burned': 574, 'consumed': 1518, 'water': 1500, 'isCheatDay': True, 'balance': -862} schedule: [('Treino A - Peito', True), ('Racha com a galera', False)] streak: 2 bmr: 1806
