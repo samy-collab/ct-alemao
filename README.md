@@ -3,34 +3,45 @@
 App para registrar treinos, refeições, fotos de evolução, cronograma e calendário.
 React + Vite no frontend, Node.js + Express no backend, PostgreSQL no Docker.
 
-## Como rodar
+## Rodar pela primeira vez
 
 Pré-requisitos: **Node 20+**, **Docker** e **openssl**.
-
-## 1. Primeira vez
 
 ```bash
 git clone https://github.com/samy-collab/ct-alemao.git
 cd ct-alemao
-./scripts/setup-env.sh     # cria .env e backend/.env com senhas aleatórias
-docker compose up -d       # sobe o Postgres (127.0.0.1:5433)
+./scripts/setup-env.sh     # cria os arquivos .env com senhas aleatórias
+docker compose up -d       # sobe o banco (Postgres)
 ```
 
-## 2. Desenvolvimento (dois terminais)
+Depois, abra dois terminais:
+
+**Terminal 1 — API**
+```bash
+cd ct-alemao/backend
+npm install
+npm run dev
+```
+
+**Terminal 2 — site**
+```bash
+cd ct-alemao/frontend
+npm install
+npm run dev
+```
+
+Abra **http://localhost:5173** e crie sua conta.
+Use `localhost`, não `127.0.0.1`, senão o login falha.
+
+## Nas próximas vezes
 
 ```bash
-# Terminal 1 — API em http://127.0.0.1:4000
-cd backend && npm install && npm run dev
+docker compose up -d                  # na raiz do projeto
+cd backend  && npm run dev            # terminal 1
+cd frontend && npm run dev            # terminal 2
 ```
 
-```bash
-# Terminal 2 — App em http://localhost:5173
-cd frontend && npm install && npm run dev
-```
-
-Abra **http://localhost:5173** (use `localhost`, não `127.0.0.1`) e crie sua conta.
-
-## 3. Produção (uma porta só)
+## Produção (uma porta só)
 
 ```bash
 cd frontend && npm install && npm run build && cd ..
